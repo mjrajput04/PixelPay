@@ -4,6 +4,7 @@ import { Button } from "@/components/ui/button"
 import { Card } from "@/components/ui/card"
 import { AnimatedCounter } from "@/components/animated-counter"
 import { ThreeHeroAnimation } from "@/components/three-hero-animation"
+import { ThemeToggle } from "@/components/theme-toggle"
 import Link from "next/link"
 import { useState, useEffect } from "react"
 
@@ -32,10 +33,7 @@ export default function Home() {
               <span className="text-white font-bold text-lg">P</span>
             </div>
             <div>
-              <span className="font-bold text-xl text-white">PIXEL</span>
-              <div className="text-cyan-200 dark:text-blue-200 text-sm font-medium transition-colors duration-300">
-                PAY
-              </div>
+              <span className="font-bold text-xl text-white">PIXELROOT</span>
             </div>
           </div>
 
@@ -608,25 +606,14 @@ export default function Home() {
                 </div>
                 <div>
                   <span className="font-bold text-xl bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
-                    PIXEL
+                    PIXELROOT
                   </span>
-                  <div className="text-cyan-400 text-sm font-medium">PAY</div>
+                  <div className="text-cyan-400 text-sm font-medium">INNOVATIONS PRIVATE LIMITED</div>
                 </div>
               </div>
               <p className="text-gray-400 mb-4">
                 Your trusted partner for all utility payments and recharges. Fast, secure, and reliable.
               </p>
-              <div className="flex space-x-4">
-                <div className="w-8 h-8 bg-blue-600 rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors cursor-pointer">
-                  <span className="text-white text-sm">f</span>
-                </div>
-                <div className="w-8 h-8 bg-blue-400 rounded-full flex items-center justify-center hover:bg-blue-500 transition-colors cursor-pointer">
-                  <span className="text-white text-sm">t</span>
-                </div>
-                <div className="w-8 h-8 bg-pink-600 rounded-full flex items-center justify-center hover:bg-pink-700 transition-colors cursor-pointer">
-                  <span className="text-white text-sm">i</span>
-                </div>
-              </div>
             </div>
 
             <div className="animate-fade-in-up delay-100">
@@ -669,24 +656,24 @@ export default function Home() {
               <h3 className="font-bold text-lg mb-4">Services</h3>
               <ul className="space-y-2">
                 <li>
-                  <a href="#mobile-recharge" className="text-gray-400 hover:text-white transition-colors">
+                  <Link href="/mobile-recharge" className="text-gray-400 hover:text-white transition-colors">
                     Mobile Recharge
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#bill-payments" className="text-gray-400 hover:text-white transition-colors">
+                  <Link href="/electricity" className="text-gray-400 hover:text-white transition-colors">
                     Bill Payments
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#dth-recharge" className="text-gray-400 hover:text-white transition-colors">
+                  <Link href="/dth" className="text-gray-400 hover:text-white transition-colors">
                     DTH Recharge
-                  </a>
+                  </Link>
                 </li>
                 <li>
-                  <a href="#electricity-bills" className="text-gray-400 hover:text-white transition-colors">
+                  <Link href="/electricity" className="text-gray-400 hover:text-white transition-colors">
                     Electricity Bills
-                  </a>
+                  </Link>
                 </li>
               </ul>
             </div>
@@ -694,18 +681,23 @@ export default function Home() {
             <div className="animate-fade-in-up delay-300">
               <h3 className="font-bold text-lg mb-4">Contact Info</h3>
               <div className="space-y-2">
-                <p className="text-gray-400">📧 support@pixelpay.com</p>
-                <p className="text-gray-400">📞 +91 9876543210</p>
-                <p className="text-gray-400">📍 123 Tech Park, Bangalore</p>
+                <p className="text-gray-400">📍 Shop 113, 2nd FL, Sitaram, Nagar, Guntur- 522001, Andhra Pradesh</p>
               </div>
             </div>
           </div>
 
           <div className="border-t border-gray-800 mt-8 pt-8 text-center">
-            <p className="text-gray-400">© 2024 PixelPay Technologies Private Limited. All rights reserved.</p>
+            <p className="text-gray-400">© 2025 PIXELROOT INNOVATIONS  PRIVATE  LIMITED. All rights reserved.</p>
           </div>
         </div>
       </footer>
+
+      {/* Floating Theme Toggle Button */}
+      <div className="fixed bottom-6 right-6 z-50">
+        <div className="bg-white dark:bg-slate-800 rounded-full p-2 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110 border border-gray-200 dark:border-slate-700">
+          <ThemeToggle />
+        </div>
+      </div>
     </div>
   )
 }

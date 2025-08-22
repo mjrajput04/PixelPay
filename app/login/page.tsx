@@ -4,7 +4,6 @@ import type React from "react"
 
 import { Button } from "@/components/ui/button"
 import { Card } from "@/components/ui/card"
-import { ThemeToggle } from "@/components/theme-toggle"
 import Link from "next/link"
 import { useState } from "react"
 
@@ -50,13 +49,12 @@ export default function LoginPage() {
             </div>
             <div>
               <span className="font-bold text-2xl bg-gradient-to-r from-cyan-400 to-blue-500 dark:from-blue-400 dark:to-indigo-400 bg-clip-text text-transparent">
-                PIXEL
+                PIXELROOT
               </span>
-              <div className="text-cyan-400 dark:text-blue-400 text-sm font-medium">PAY</div>
             </div>
           </Link>
           <h1 className="text-3xl font-bold text-white mb-2">Welcome Back</h1>
-          <p className="text-purple-100 dark:text-slate-300">Sign in to your PixelPay account</p>
+          <p className="text-purple-100 dark:text-slate-300">Sign in to your PixelRoot account</p>
         </div>
 
         {/* Login Form */}
@@ -175,12 +173,7 @@ export default function LoginPage() {
         </div>
       </div>
 
-      {/* Floating Theme Toggle Button */}
-      <div className="fixed bottom-6 right-6 z-50">
-        <div className="bg-white dark:bg-slate-800 rounded-full p-2 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-110 border border-gray-200 dark:border-slate-700">
-          <ThemeToggle />
-        </div>
-      </div>
+
     </div>
   )
 }
